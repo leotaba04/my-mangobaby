@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G's Mango Sticky Rice ATBP</title>
+  <link rel="icon" type="image/png" href="pic1.jpeg">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🍋 G’s Sticky Rice</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#about">About</a></li>
+      <li><a href="#why-choose">Why Choose Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>G's MANGO STICKY RICE ATBP</h1>
+      <h2><p>Delicious sticky rice delivered fresh to your door! Explore our services for recipes, delivery, and more.</p></h2>
+      
+      <img src="pic1.jpeg" alt="Sticky Rice" class="hero-img">
+    </div>
+  </section>
+
+  <section class="section light" id="product">
+  <h2>Our Menu</h2>
+  <p>We offer a variety of sticky rice delights — scroll to see all our flavors!</p>
+
+  <div class="menu-slider">
+    <button class="slide-btn prev-btn">‹</button>
+
+    <div class="menu-track">
+      <div class="menu-item">
+        <img src="menu1.jpg" alt="Sticky Rice with Durian Sauce">
+        <h3>Sticky Rice with Durian Sauce</h3>
+        <h4><p class="price">Regular ₱85</p></h4>
+          <h4><p class="price"> Small ₱50</p></h4>
+        <p>Rich, creamy durian paired with sweet coconut milk over sticky rice — bold, aromatic, and indulgent.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="menu2.jpg" alt="Avocado Sticky Rice">
+        <h3>Avocado Sticky Rice</h3>
+        <h4><p class="price">Regular ₱85</p></h4>
+          <h4><p class="price"> Small ₱50</p></h4>
+        <p>Creamy avocado mixed with coconut milk and a touch of lime for a smooth, refreshing twist.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="menu3.jpg" alt="Dragon fruit Sticky Rice">
+        <h3>Dragon Fruit Sticky Rice</h3>
+        <h4><p class="price">Regular ₱85</p></h4>
+          <h4><p class="price"> Small ₱50</p></h4>
+        <p>Vibrant dragon fruit with lightly sweetened coconut cream and a sprinkle of toasted sesame seeds.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="menu4.jpg" alt="Banana Sticky Rice">
+        <h3>Banana Sticky Rice</h3>
+        <h4><p class="price">Regular ₱70 </p></h4>
+          <h4><p class="price"> Small ₱40</p></h4>
+        <p>Caramelized bananas served with warm coconut cream and a hint of cinnamon — comforting and sweet.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="menu5.jpg" alt="Mango Sticky Rice">
+        <h3>Mango Sticky Rice</h3>
+        <h3>Price</h3>
+        <h4><p class="price">Regular ₱90 </p></h4>
+          <h4><p class="price"> Small ₱55</p></h4>
+        <p>Ripe mango slices atop fragrant sticky rice, finished with rich coconut sauce — a classic favorite.</p>
+      </div>
+    </div>
+
+   
+
+    <button class="slide-btn next-btn">›</button>
+  </div>
+</section>
+ 
+<!-- Modal Popup -->
+<div id="menuModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImage" src="" alt="Menu Image">
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+
+    <div class="price-list" id="modalPrice"></div>
+
+    <a id="orderBtn" href="#" target="_blank" class="order-btn">Order Now</a>
+  </div>
+</div>
+
+
+
+  <section id="about" class="about">
+  <h2>About Us</h2>
+  <div class="about-container">
+    <div class="about-box">
+      <h3>Our Story</h3>
+      <p>Founded with passion for local flavors, our shop started as a small family business bringing joy through delicious homemade dishes.</p>
+    </div>
+    <div class="about-box">
+      <h3>Our Mission</h3>
+      <p>To serve high-quality meals that celebrate Filipino culture while maintaining affordability and warmth in every service.</p>
+    </div>
+    <div class="about-box">
+      <h3>Our Vision</h3>
+      <p>We aim to be a beloved local destination where families and friends create lasting memories over great food.</p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="why-choose" class="why-choose">
+  <h2>Why Choose Us</h2>
+  <div class="why-container">
+    <div class="why-box">
+      <h3>High Quality</h3>
+      <p>We use only the freshest ingredients and prepare each dish with care and passion.</p>
+    </div>
+    <div class="why-box">
+      <h3>Affordable Prices</h3>
+      <p>Enjoy delicious meals that don’t break your budget — great taste at great value.</p>
+    </div>
+    <div class="why-box">
+      <h3>Friendly Service</h3>
+      <p>Our team is dedicated to serving you with a smile, making every visit enjoyable.</p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="testimonials" class="testimonials">
+  <h2>Testimonials</h2>
+  <div class="testimonial-container">
+    <div class="testimonial-box">
+      <p>"The food was absolutely amazing! The flavors were so authentic."</p>
+      <div class="testimonial-author">– Maria Santos</div>
+    </div>
+    <div class="testimonial-box">
+      <p>"Fast service and friendly staff. Definitely coming back again!"</p>
+      <div class="testimonial-author">– John Cruz</div>
+    </div>
+    <div class="testimonial-box">
+      <p>"Beautifully presented dishes and very affordable prices."</p>
+      <div class="testimonial-author">– Anne Dela Peña</div>
+    </div>
+  </div>
+</section>
+
+
+      
+
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Reach out for inquiries: Email us at <a href="mailto:example@gmail.com">lorenzolauraya16@yahoo.com</a></p>
+    <P>facebook: <a href="https://www.facebook.com/https://www.facebook.com/profile.php?id=615649901516642">G's Mango Sticky Rice ATBP</a></P>
+    <p>  or call 09972475402.</p>
+    <a href="https://example.com/sticky-rice" class="btn">Visit Our Website</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2020 G’s Mango Sticky Rice ATBP. All rights reserved.</p>
+  </footer>
+
+  <script>
+  const track = document.querySelector('.menu-track');
+  const prevBtn = document.querySelector('.prev-btn');
+  const nextBtn = document.querySelector('.next-btn');
+
+  nextBtn.addEventListener('click', () => {
+    track.scrollBy({ left: 320, behavior: 'smooth' });
+  });
+
+  prevBtn.addEventListener('click', () => {
+    track.scrollBy({ left: -320, behavior: 'smooth' });
+  });
+</script>
+
+<script>
+  const modal = document.getElementById("menuModal");
+  const modalImg = document.getElementById("modalImage");
+  const modalTitle = document.getElementById("modalTitle");
+  const modalDesc = document.getElementById("modalDesc");
+  const modalPrice = document.getElementById("modalPrice");
+  const orderBtn = document.getElementById("orderBtn");
+  const closeBtn = document.querySelector(".close");
+
+  document.querySelectorAll(".menu-item").forEach(item => {
+    item.addEventListener("click", () => {
+      const img = item.querySelector("img").src;
+      const title = item.querySelector("h3").textContent;
+      const desc = item.querySelectorAll("p")[item.querySelectorAll("p").length - 1].textContent;
+      const prices = Array.from(item.querySelectorAll(".price"))
+        .map(p => p.textContent)
+        .join("<br>");
+
+      modalImg.src = img;
+      modalTitle.textContent = title;
+      modalDesc.textContent = desc;
+      modalPrice.innerHTML = prices;
+
+      // Messenger link 
+      orderBtn.href = "https://m.me/615649901516642" ; 
+      modal.style.display = "flex";
+    });
+  });
+
+  closeBtn.onclick = () => {
+    modal.style.display = "none";
+  };
+
+  window.onclick = (e) => {
+    if (e.target === modal) modal.style.display = "none";
+  };
+</script>
+
+</body>
+</html>
